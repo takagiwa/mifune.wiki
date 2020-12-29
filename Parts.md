@@ -4,7 +4,7 @@
 * Push switch:  NKK Switches AB11AP-HA
 * FPGA Board: TE0890-01-P1C-5-A
 * JTAG interface: TE0790-03 standard
-* Input zener: Nexperia BZT52-C5V1X
+* Power input protection: Nexperia PRTR5V0U2X,215 (refer TE0790)
 
 5V > TE0890 > 3.3V
 
