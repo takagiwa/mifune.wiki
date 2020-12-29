@@ -1,0 +1,1 @@
+seven segment LED: Vishay TDSR1360-IK
