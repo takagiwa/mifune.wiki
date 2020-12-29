@@ -3,4 +3,8 @@
 * Toggle switch: NKK Switches A11JP
 * Push switch:  NKK Switches AB11AP-HA
 * FPGA Board: TE0890-01-P1C-5-A
-* JTAG interface: TE0790-03
+* JTAG interface: TE0790-03 standard
+
+5V > TE0890 > 3.3V
+
+USB > TE0790 < 3.3V
