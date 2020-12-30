@@ -7,6 +7,9 @@
 * Power input protection: Nexperia PRTR5V0U2X,215 (refer TE0790)
 * USB mini-B connector: TE Connectivity 1734035-1
 * Capacitor: Taiyo Yuden EMK212ABJ106KG-T
+* Resistor array 82ohm: Panasonic EXB-N8V820JX
+* Resistor array 2.2kohm: Panasonic EXB-N8V222JX
+
 
 5V > TE0890 > 3.3V
 
