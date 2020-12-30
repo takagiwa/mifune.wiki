@@ -6,6 +6,7 @@
 * JTAG interface: TE0790-03 standard
 * Power input protection: Nexperia PRTR5V0U2X,215 (refer TE0790)
 * USB mini-B connector: TE Connectivity 1734035-1
+* Capacitor: Taiyo Yuden EMK212ABJ106KG-T
 
 5V > TE0890 > 3.3V
 
