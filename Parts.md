@@ -9,6 +9,7 @@
 * Capacitor: Taiyo Yuden EMK212ABJ106KG-T
 * Resistor array 82ohm: Panasonic EXB-N8V820JX
 * Resistor array 2.2kohm: Panasonic EXB-N8V222JX
+* Resistor array 1.5kohm: Panasonic EXB-N8V152JX
 
 
 5V > TE0890 > 3.3V
